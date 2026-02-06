@@ -1,7 +1,11 @@
-# Homebrew Tap for reduan2660
+# homebrew-tap
 
-## Installation
+Homebrew tap for [swapenv](https://github.com/reduan2660/swapenv) — switch and sync your environment conveniently.
 
-```bash
-brew tap reduan2660/tap
-brew install switchenv
+## Install
+
+brew install --cask reduan2660/tap/swapenv
+
+## Upgrade
+
+brew upgrade --cask swapenv
