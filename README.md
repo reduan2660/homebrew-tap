@@ -4,8 +4,12 @@ Homebrew tap for [swapenv](https://github.com/reduan2660/swapenv) — switch and
 
 ## Install
 
+```zsh
 brew install --cask reduan2660/tap/swapenv
+```
 
 ## Upgrade
 
+```zsh
 brew upgrade --cask swapenv
+```
